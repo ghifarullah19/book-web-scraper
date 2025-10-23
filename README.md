@@ -36,10 +36,12 @@ Skrip ini dibangun menggunakan library `Selenium` untuk mengotomatisasi browser 
 
 ## Struktur Folder
 
+```
 Web Scrapper/
 ├── main.py # Skrip utama scraper
 ├── msedgedriver.exe # Driver browser yang kamu download
 └── book.json # (File ini akan terbuat setelah skrip dijalankan)
+```
 
 ## Contoh Output
 
